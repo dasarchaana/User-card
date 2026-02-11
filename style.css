@@ -1,0 +1,43 @@
+.heading{
+ justify-self: center;
+}
+
+.user-card{
+   width:350px;
+   border:2px solid gray;
+   border-radius: 20px;
+   margin-left:20px;
+   height:220px;
+   background-color:#f2f2f2;
+   overflow:hidden;
+}
+
+#user_container{
+  display:flex;
+  flex-wrap: wrap;
+  gap:10px;
+}
+
+.card-body{
+  display:flex;
+  justify-content: space-between;
+  padding:10px;
+}
+
+.img-sec img{
+  height:100px;
+  border-radius: 10px;
+}
+
+.nameSec{
+  height:40px;
+  background-color: brown;
+  color:white;
+  font-size: 18px;
+  text-align: center;
+  padding-top: 10px;
+}
+
+.details{
+  font-size:14px;
+}
